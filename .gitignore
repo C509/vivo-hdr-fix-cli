@@ -1,0 +1,20 @@
+# Local photo samples and output are not part of this source repository.
+tests/local_samples/
+converted/
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.heic
+*.HEIC
+*.png
+*.PNG
+*.mp4
+*.MP4
+*.bak
+*.tmp
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.DS_Store
